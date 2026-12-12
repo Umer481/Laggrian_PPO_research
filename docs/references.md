@@ -30,13 +30,16 @@ References use author–year citations. Titles, authors, and publication links w
 
 ## Citing this study
 
-Asghar, S. N. A. (n.d.). *Curriculum constraint tightening in Lagrangian PPO: A controlled empirical study of λ stability and generalization in discrete navigation* [Unpublished preprint]. National University of Sciences and Technology, Pakistan.
+**Authors:** Shah Nawaz Ali Asghar and Umar Hanif  
+**Affiliation (both authors):** National University of Sciences and Technology (NUST), Pakistan.
 
-This metadata comes from the supplied manuscript. It states no publication year or DOI; neither is invented here. Its PDF is excluded from this repository. The manuscript credits [shahnawaz05/Safe_cirriculum](https://github.com/shahnawaz05/Safe_cirriculum) as the original code source. Cite the exact commit of [this repository](https://github.com/Umer481/Laggrian_PPO_research) separately when describing the documented software version.
+Asghar, S. N. A., & Hanif, U. (n.d.). *Curriculum constraint tightening in Lagrangian PPO: A controlled empirical study of λ stability and generalization in discrete navigation* [Unpublished preprint]. National University of Sciences and Technology, Pakistan.
+
+The title follows the supplied manuscript; the author attribution has been updated for this repository. The manuscript states no publication year or DOI; neither is invented here. Its PDF is excluded from this repository. The manuscript credits [shahnawaz05/Safe_cirriculum](https://github.com/shahnawaz05/Safe_cirriculum) as the original code source. Cite the exact commit of [this repository](https://github.com/Umer481/Laggrian_PPO_research) separately when describing the documented software version.
 
 ```bibtex
 @misc{asghar_curriculum_undated,
-  author = {Shah Nawaz Ali Asghar},
+  author = {Asghar, Shah Nawaz Ali and Hanif, Umar},
   title = {Curriculum Constraint Tightening in Lagrangian PPO:
            A Controlled Empirical Study of {$\lambda$} Stability
            and Generalization in Discrete Navigation},

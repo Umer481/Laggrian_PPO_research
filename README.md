@@ -97,6 +97,9 @@ For the full 12-run experiment, evaluation, and plotting, follow [reproduction i
 
 ## Study attribution
 
-Asghar, S. N. A. (n.d.). *Curriculum constraint tightening in Lagrangian PPO: A controlled empirical study of λ stability and generalization in discrete navigation* [Unpublished preprint]. National University of Sciences and Technology, Pakistan.
+**Authors:** Shah Nawaz Ali Asghar and Umar Hanif  
+**Affiliation (both authors):** National University of Sciences and Technology (NUST), Pakistan.
 
-The title and author come from the supplied manuscript; no publication year or DOI is stated. The manuscript credits the [original source repository](https://github.com/shahnawaz05/Safe_cirriculum). This repository preserves its Git history and adds documentation. The manuscript PDF is not distributed here. See [citation guidance](docs/references.md#citing-this-study).
+Asghar, S. N. A., & Hanif, U. (n.d.). *Curriculum constraint tightening in Lagrangian PPO: A controlled empirical study of λ stability and generalization in discrete navigation* [Unpublished preprint]. National University of Sciences and Technology, Pakistan.
+
+The title follows the supplied manuscript; the author attribution has been updated for this repository. No publication year or DOI is stated. The manuscript credits the [original source repository](https://github.com/shahnawaz05/Safe_cirriculum). This repository preserves its Git history and adds documentation. The manuscript PDF is not distributed here. See [citation guidance](docs/references.md#citing-this-study).
