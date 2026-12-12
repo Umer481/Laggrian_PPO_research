@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"figures":"node build-figures.mjs"},"dependencies":{"vega":"6.4.2"}}
